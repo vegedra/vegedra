@@ -1,14 +1,13 @@
 # Oi, é o Ivo.
 
-Bem-vindo(a) ao meu perfil. Sou estudante de ADS e mexo com computadores desde que me entendo por gente.
+Bem-vindo(a) ao meu perfil. Sou um estudante de ADS e mexo com computadores desde que me entendo por gente.
 
 ---
 
 ## Sobre Mim
 
-- Fiz Desenvolvimento de Sistemas na Etec de Itaquera e agora estou fazendo Análise e Desenvolvimento de Sistemas na Unidrummond;
-- Estou estudando para ser Desenvolvedor Back-End e também para entrar na área de dados;
-- Ainda não trabalho na área...
+- Fiz Desenvolvimento de Sistemas na Etec de Itaquera e agora estou cursando Análise e Desenvolvimento de Sistemas na Unidrummond;
+- Desenvolvedor Back-End com interesse na área de dados;
 
 ---
 
@@ -17,11 +16,11 @@ Bem-vindo(a) ao meu perfil. Sou estudante de ADS e mexo com computadores desde q
 - **Linguagens:** 
   - Python;
   - Java;
-  - Javascript;
+  - Lua
   - SQL;
   - C;
-  - Batch;
-  - HTML & CSS;
+  - Batch/shell;
+  - HTML, CSS e Javascript;
 
 
 - **Ferramentas:**
@@ -31,7 +30,7 @@ Bem-vindo(a) ao meu perfil. Sou estudante de ADS e mexo com computadores desde q
   - Anaconda;
   - Jupyter;
   - Photoshop;
-  - Pacote Office;
+    
 ---
 
 ## Projetos
@@ -51,5 +50,3 @@ Bem-vindo(a) ao meu perfil. Sou estudante de ADS e mexo com computadores desde q
 - **E-mail:** pedroivo0513@gmail.com
 - **LinkedIn:** [Pedro Ivo](https://www.linkedin.com/in/pedro-ivo-rocha/)
 - **Meu site:** [vegedra](https://vegedra.github.io/)
-
----
